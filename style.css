@@ -1,0 +1,211 @@
+
+/* GENERAL SETTINGS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF8EC;
+    color: #444;
+}
+
+/* HEADER */
+header {
+    background-color: #F8C8DC;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: #713B68;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* NAVIGATION */
+nav a {
+    text-decoration: none;
+    color: #713B68;
+    font-weight: bold;
+    margin: 10px;
+    display: inline-block;
+}
+
+nav a:hover {
+    color: #E65B91;
+}
+
+/* HERO SECTION */
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background-color: #DCCBFF;
+}
+
+.hero h2 {
+    font-size: 35px;
+    color: #563A82;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    font-size: 18px;
+    margin-bottom: 20px;
+}
+
+/* BUTTONS */
+button, .explore-btn {
+    background-color: #F08BB5;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 20px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 15px;
+    display: inline-block;
+}
+
+button:hover, .explore-btn:hover {
+    background-color: #D85D91;
+}
+
+/* BOOK SECTION */
+.book-section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+.book-section h2 {
+    color: #713B68;
+    margin-bottom: 25px;
+}
+
+.book-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.book-card {
+    background-color: white;
+    width: 210px;
+    padding: 18px;
+    border-radius: 15px;
+    box-shadow: 0 3px 10px #ddd;
+    transition: transform 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-7px);
+}
+
+.book-cover {
+    height: 170px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 65px;
+    margin-bottom: 15px;
+    background-color: #FFE59A;
+}
+
+.book-card h3 {
+    color: #713B68;
+    margin-bottom: 8px;
+}
+
+.book-card p {
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.price {
+    color: #E65B91;
+    font-weight: bold;
+}
+
+/* CONTENT SECTION */
+.content {
+    padding: 45px 25px;
+    text-align: center;
+    line-height: 1.8;
+}
+
+.content h2 {
+    color: #713B68;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+.content p {
+    max-width: 750px;
+    margin: 10px auto;
+}
+
+/* CALCULATOR */
+.calculator {
+    background-color: #F8C8DC;
+    max-width: 450px;
+    margin: 30px auto;
+    padding: 30px;
+    border-radius: 20px;
+}
+
+.calculator h2 {
+    color: #713B68;
+    margin-bottom: 15px;
+}
+
+.calculator input {
+    width: 100%;
+    padding: 12px;
+    margin: 15px 0;
+    border: 2px solid #DCCBFF;
+    border-radius: 10px;
+    font-size: 16px;
+}
+
+#result {
+    margin-top: 20px;
+    color: #713B68;
+    line-height: 1.8;
+    font-weight: bold;
+}
+
+/* FOOTER */
+footer {
+    background-color: #DCCBFF;
+    color: #563A82;
+    text-align: center;
+    padding: 20px;
+    margin-top: 35px;
+}
+
+/* MOBILE DESIGN */
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        margin: 6px;
+        font-size: 14px;
+    }
+
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    .book-card {
+        width: 90%;
+        max-width: 300px;
+    }
+}
+

@@ -1,0 +1,113 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home | The Book Nook</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+<header>
+    <h1>📚 The Book Nook</h1>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="fiction.html">Fiction</a>
+        <a href="education.html">Education</a>
+        <a href="bestsellers.html">Bestsellers</a>
+        <a href="about.html">About Us</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Welcome to The Book Nook!</h2>
+
+    <p>
+        Your little corner of stories,
+        knowledge and imagination.
+    </p>
+
+    <a href="fiction.html" class="explore-btn">
+        Explore Books
+    </a>
+</section>
+
+<section class="book-section">
+
+    <h2>✨ Featured Books</h2>
+
+    <div class="book-container">
+
+        <div class="book-card">
+            <div class="book-cover">📖</div>
+            <h3>The Secret Garden</h3>
+            <p>A beautiful story of friendship.</p>
+            <p class="price">Rs. 850</p>
+        </div>
+
+        <div class="book-card">
+            <div class="book-cover"
+                 style="background:#BDE8F5">🪄</div>
+            <h3>Harry Potter</h3>
+            <p>A magical adventure.</p>
+            <p class="price">Rs. 1200</p>
+        </div>
+
+        <div class="book-card">
+            <div class="book-cover"
+                 style="background:#F8C8DC">🌷</div>
+            <h3>Little Women</h3>
+            <p>A heartwarming family story.</p>
+            <p class="price">Rs. 950</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="content">
+
+    <div class="calculator">
+
+        <h2>📚 Book Price Calculator</h2>
+
+        <p>Enter the name of your favourite book:</p>
+
+        <input
+            type="text"
+            id="bookName"
+            placeholder="Enter book name"
+        >
+
+        <p>Enter the quantity:</p>
+
+        <input
+            type="number"
+            id="quantity"
+            min="1"
+            step="1"
+            placeholder="Enter quantity"
+        >
+
+        <button onclick="calculatePrice()">
+            Calculate Price ✨
+        </button>
+
+        <h3 id="result"></h3>
+
+    </div>
+
+</section>
+
+<footer>
+    <p>
+        © 2026 The Book Nook |
+        Made with ❤️ for Book Lovers
+    </p>
+</footer>
+
+</body>
+</html>
+
